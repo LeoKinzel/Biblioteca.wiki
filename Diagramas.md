@@ -1,3 +1,7 @@
+## **Fluxograma do Sistema**
+
+![Fluxograma do Sistema](https://github.com/LeoKinzel/Biblioteca/blob/main/diagramasextras/fluxograma%20sistema.png)
+
 ## **Diagramas do Banco de Dados**
 
 * **Diagrama Conceitual:**
