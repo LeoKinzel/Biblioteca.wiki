@@ -8,6 +8,14 @@
 
 * **Consultas**: O usuário que acessa o sistema pode realizar diversas consultas como, livros disponíveis, lista de clientes e histórico de empréstimo.
 
+
+***
+
+
+# **Integrações**  
+
+O sistema deverá integrar com um banco de dados SQLite para trabalhar com os dados.
+
 ***
 
 
