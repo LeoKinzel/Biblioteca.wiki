@@ -1,3 +1,17 @@
+# **Regras**  
+
+* **Cliente**: É quem está solicitação a locação do livro. Para locar é necessário cadastro no sistema. Cada Cliente pode locar apenas um livro por vês mas pode fazer várias locações.
+
+
+* **Funcionário**: É quem está locando o livro. Os Funcionários podem locar diversos Livros, mas apenas um livro por locação.
+
+
+* **Consultas**: O usuário que acessa o sistema pode realizar diversas consultas como, livros disponíveis, lista de clientes, histórico de empréstimo e demais.
+
+***
+
+
+
 # **Especificação das Telas solicitadas nos requisitos**
 
 * ### Menu  
