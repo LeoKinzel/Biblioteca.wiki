@@ -6,7 +6,7 @@
 * **Funcionário**: É quem está locando o livro. Os Funcionários podem locar diversos Livros, mas apenas um livro por locação.
 
 
-* **Consultas**: O usuário que acessa o sistema pode realizar diversas consultas como, livros disponíveis, lista de clientes, histórico de empréstimo e demais.
+* **Consultas**: O usuário que acessa o sistema pode realizar diversas consultas como, livros disponíveis, lista de clientes e histórico de empréstimo.
 
 ***
 
